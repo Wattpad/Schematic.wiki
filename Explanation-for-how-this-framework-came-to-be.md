@@ -3,6 +3,9 @@ Original PR that is introduced to Wattpad code base (no public access): https://
 TLDR; Investigated making a micro-framework for constraints.
 Looking for feedback, it was a fun experience attempting to make this work.
 
+Author: Alexander Figueroa, alexjfigueroa@gmail.com
+Now maintained by: iOS engineers at Wattpad
+
 ## Inspiration
 
 I was inspired by this [article](https://medium.com/@johnsundell/building-a-declarative-animation-framework-in-swift-part-1-26e83a2b0819) which talks about designing a declarative API for Animations.
